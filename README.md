@@ -1,4 +1,4 @@
-# Glynac HashiCorp Stack
+# HashiCorp Implementation
 
 A comprehensive, production-simulated lab environment for deploying, managing, and operating a full HashiCorp stack (Consul, Nomad, and Vault).
 
